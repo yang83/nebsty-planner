@@ -6,9 +6,9 @@
     "notes_ko": "Mac 베타는 TestFlight 로 옮겼습니다. 링크로 참여하면 새 빌드를 자동으로 받습니다. 쓰던 데이터 폴더는 그대로 이어서 쓸 수 있습니다."
   },
   "windows": {
-    "version": "0.8.0",
-    "url": "https://github.com/yang83/nebsty-planner/releases/download/v0.8.0/Nebsty-Planner-0.8.0-Setup.exe",
-    "notes": "First Windows release.",
-    "notes_ko": "첫 Windows 판입니다."
+    "version": "1.0.3",
+    "url": "https://github.com/yang83/nebsty-planner/releases/download/v1.0.3/Nebsty-Planner-1.0.3-Setup.exe",
+    "notes": "- **Times on to-dos**: type `@15:00` or `@3pm` — shows as ⏰ and on the day/week timeline\n- **Richer Markdown**: math (LaTeX, `\\ce{}`), Mermaid diagrams, callouts `> [!TIP]`, `==highlight==`, footnotes, code highlighting\n- Mode button now reads **Edit / View**\n- New spectrograph sample project with systems-engineering documents",
+    "notes_ko": "- **할 일에 시각**: `@15:00` · `@오후3시` 처럼 쓰면 ⏰ 칩으로, 일간 · 주간 시간표에도 보입니다\n- **마크다운 확장**: 수식(LaTeX · 화학식 `\\ce{}`) · Mermaid 다이어그램 · 콜아웃 `> [!TIP]` · `==형광펜==` · 각주 · 코드 색칠\n- 모드 단추 이름을 **Edit / View** 로\n- 분광기 개발 샘플 프로젝트 (시스템 엔지니어링 문서)"
   }
 }
